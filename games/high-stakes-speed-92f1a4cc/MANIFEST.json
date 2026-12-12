@@ -1,0 +1,19 @@
+{
+ "trend": "high stakes speed",
+ "spec": "high_stakes_speed",
+ "mechanism": "sub-pixel acceleration coefficients + screen-shake interrupt",
+ "sha256": "92f1a4cc3d8448a0a8716b2f43186370a0a99f1154076c5b96b758a0ba22f99a",
+ "bytes": 65536,
+ "instructions": 970,
+ "victory_frame": 215,
+ "flags": 7,
+ "edge_seeds": 4,
+ "edge_game_overs": 4,
+ "mechanic_verdict": "CERTIFIED",
+ "mechanic_evidence": 1.25,
+ "linker": "7/7",
+ "verdict": "SHIPPABLE",
+ "reasons": [],
+ "feedback": null,
+ "elapsed_s": 0.8
+}
